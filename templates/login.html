@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="">
+    <title>NLP App</title>
+</head>
+<body>
+    <main>
+        <h1>NLP App</h1>
+
+        <h3>Welcome</h3>
+        {%if status %}
+            <p>{{status}}</p>
+        {% endif %}
+        <script>
+            
+            const StoreData=(e)=>{
+                e.preventDefault();
+                
+            }
+        </script>
+        <form action="/perform_login"  method="GET" onsubmit="StoreData">
+            <label for="">Enter your username</label>
+            <input id="" type="text" name="username" value=""/>
+
+            <label for="">Enter your email</label>
+            <input id="" type="email" name="email" value=""/>
+            
+            <label>Enter your password</label>
+            <input type="password" name="password"/>
+
+            <button type="submit" value="Login">Login</button>
+        </form>
+
+        <p>
+            Not a member?
+            <a href="/register">Register Here</a>
+        </p>
+    </main>
+    <footer></footer>
+</body>
+</html>

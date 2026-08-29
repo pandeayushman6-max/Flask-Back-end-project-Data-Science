@@ -1,0 +1,7 @@
+*,*::after,*::before{
+    background-color: aqua;
+    box-sizing:border-box;
+}
+body{
+    box-sizing:border-box;
+}
